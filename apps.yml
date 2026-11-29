@@ -1,0 +1,33 @@
+apps:
+  - id: "hype"
+    name: "Hype"
+    logo: "https://raw.githubusercontent.com/littlebitstudios/docker-hype/main/root/usr/share/selkies/www/icon.png"
+    url: "https://github.com/littlebitstudios/docker-hype"
+    provider: "docker"
+    provider_config:
+      image: "ghcr.io/littlebitstudios/docker-hype:main"
+      port: 3001
+      nvidia_support: true
+      dri3_support: true
+      type: "app"
+      autostart: true
+      url_support: false
+      open_support: true
+      extensions:
+        - md
+
+  - id: "ladybird"
+    name: "Ladybird"
+    logo: "https://raw.githubusercontent.com/littlebitstudios/docker-ladybird/master/root/usr/share/selkies/www/icon.png"
+    url: "https://github.com/littlebitstudios/docker-ladybird"
+    provider: "docker"
+    provider_config:
+      image: "ghcr.io/littlebitstudios/docker-ladybird:master"
+      port: 3001
+      nvidia_support: true
+      dri3_support: true
+      type: "browser"
+      autostart: true
+      url_support: true
+      open_support: false
+      extensions: []

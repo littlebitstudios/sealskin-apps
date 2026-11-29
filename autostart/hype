@@ -1,0 +1,3 @@
+#!/bin/bash
+
+hype open ${SEALSKIN_FILE:+"$SEALSKIN_FILE"}
