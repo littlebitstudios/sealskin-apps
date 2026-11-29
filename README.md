@@ -19,3 +19,5 @@ Add the raw `apps.yml` URL as a custom store in the SealSkin admin UI:
 ```text
 https://raw.githubusercontent.com/littlebitstudios/sealskin-apps/main/apps.yml
 ```
+
+`provider_config.port` is the container's **plain HTTP** Selkies port, `3000`. The images also expose `3001` for direct HTTPS access outside SealSkin, but SealSkin's readiness check uses HTTP, so pointing it at `3001` leaves launches stuck at "waiting for the desktop to respond".
