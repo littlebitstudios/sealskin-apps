@@ -17,7 +17,5 @@ A [SealSkin](https://docs.linuxserver.io/selkies/components/sealskin-apps) app r
 Add the raw `apps.yml` URL as a custom store in the SealSkin admin UI:
 
 ```text
-https://raw.githubusercontent.com/jaherron/sealskin-apps/main/apps.yml
+https://raw.githubusercontent.com/littlebitstudios/sealskin-apps/main/apps.yml
 ```
-
-For ngit/GitHub hosting, use the appropriate raw URL for your preferred mirror.
