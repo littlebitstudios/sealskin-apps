@@ -47,3 +47,19 @@ apps:
       url_support: false
       open_support: false
       extensions: []
+
+  - id: "staircase"
+    name: "Staircase"
+    logo: "https://raw.githubusercontent.com/littlebitstudios/docker-staircase/master/root/usr/share/selkies/www/icon.png"
+    url: "https://github.com/littlebitstudios/docker-staircase"
+    provider: "docker"
+    provider_config:
+      image: "ghcr.io/littlebitstudios/docker-staircase:main"
+      port: 3000
+      nvidia_support: true
+      dri3_support: true
+      type: "app"
+      autostart: true
+      url_support: false
+      open_support: false
+      extensions: []
