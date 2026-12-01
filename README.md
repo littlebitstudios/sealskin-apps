@@ -11,6 +11,7 @@ A [SealSkin](https://docs.linuxserver.io/selkies/components/sealskin-apps) app r
 
 - **Hype** - Markdown presentation app ([docker-hype](https://github.com/littlebitstudios/docker-hype))
 - **Ladybird** - Ladybird browser ([docker-ladybird](https://github.com/littlebitstudios/docker-ladybird))
+- **DENOS** - Nostr signer ([docker-denos](https://github.com/littlebitstudios/docker-denos))
 
 ## Usage
 

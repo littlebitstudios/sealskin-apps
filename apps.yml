@@ -31,3 +31,19 @@ apps:
       url_support: true
       open_support: false
       extensions: []
+
+  - id: "denos"
+    name: "DENOS"
+    logo: "https://raw.githubusercontent.com/littlebitstudios/docker-denos/master/root/usr/share/selkies/www/icon.png"
+    url: "https://github.com/littlebitstudios/docker-denos"
+    provider: "docker"
+    provider_config:
+      image: "ghcr.io/littlebitstudios/docker-denos:master"
+      port: 3000
+      nvidia_support: true
+      dri3_support: true
+      type: "app"
+      autostart: true
+      url_support: false
+      open_support: false
+      extensions: []
