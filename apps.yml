@@ -38,7 +38,7 @@ apps:
     url: "https://github.com/littlebitstudios/docker-denos"
     provider: "docker"
     provider_config:
-      image: "ghcr.io/littlebitstudios/docker-denos:master"
+      image: "ghcr.io/littlebitstudios/docker-denos:main"
       port: 3000
       nvidia_support: true
       dri3_support: true
